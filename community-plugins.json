@@ -19248,5 +19248,12 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
-  }
+  },
+  {
+  "id": "mac-tts",
+  "name": "Local Mac TTS",
+  "author": "noniboy",
+  "description": "Speak and save notes using the built-in macOS say command. No external server required.",
+  "repo": "katnino/obsidian-mac-tts"
+}
 ]
